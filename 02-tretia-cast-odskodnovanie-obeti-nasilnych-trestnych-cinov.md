@@ -60,6 +60,10 @@ Príklad: Obeť ublíženia na zdraví sa nepripojí s nárokom na náhradu ško
 
 #### Rozsah odškodnenia
 
+**Právoplatnosť pri osobitnom odškodnení.** Súd pri aplikácii vtedajšieho ods. 1 odlíšil nemajetkovú ujmu uplatnenú voči obžalovanému od samostatnej požiadavky na odškodnenie podľa zákona o obetiach trestných činov. Pri druhej požiadavke poukázal na to, že vydávaný odsudzujúci rozsudok ešte nenadobudol právoplatnosť.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 6. 11. 2020, [3T/10/2020](https://obcan.justice.sk/content/public/item/5b264d14-b4da-44b1-8e05-3530a224bcb6), ECLI:SK:SSPK:2020:9520100067.15.*
+
 ### § 12
 
 **Znenie predpisu:**
